@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flashcard Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel form-panel">
+        <h1>Flashcard Studio</h1>
+        <p>Create quick study cards and flip through them instantly.</p>
+
+        <form id="card-form">
+          <label for="question-input">Question</label>
+          <input id="question-input" name="question" placeholder="Enter a question" required />
+
+          <label for="answer-input">Answer</label>
+          <input id="answer-input" name="answer" placeholder="Enter the answer" required />
+
+          <button type="submit">Add Card</button>
+        </form>
+      </section>
+
+      <section class="panel card-panel">
+        <div class="flashcard-container">
+          <div class="flashcard-card" id="flashcard">
+            <div class="card-face front">
+              <p class="face-label">Front</p>
+              <h2 id="front-text">Add your first card</h2>
+            </div>
+            <div class="card-face back">
+              <p class="face-label">Back</p>
+              <p id="back-text">Your answer will appear here.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="prev-btn" type="button">Previous</button>
+          <span id="counter">0 / 0</span>
+          <button id="flip-btn" type="button">Flip</button>
+          <button id="next-btn" type="button">Next</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
